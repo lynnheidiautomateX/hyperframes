@@ -14,18 +14,18 @@ This worksheet forces three things people skip:
 
 ## The six steps
 
-| Step          | What you write                                             | Time  |
-| ------------- | ---------------------------------------------------------- | ----- |
-| 1. Decision   | "I am deciding ___ by ___. I would change my mind if ___." | 2 min |
-| 2. Compress   | One line per input: claim, evidence, tag                   | 5 min |
-| 3. Map        | 5 to 7 boxes with arrows, plus conflicts and gaps          | 5 min |
-| 4. Constraint | The one limit, and a 7 day test that could prove you wrong | 4 min |
-| 5. Transfer   | One other place the same pattern applies                   | 2 min |
-| 6. Log        | A prediction and a check date                              | 2 min |
+| Step          | What you write                                                           | Time  |
+| ------------- | ------------------------------------------------------------------------ | ----- |
+| 1. Decision   | "I am deciding [what] by [date]. I would change my mind if [condition]." | 2 min |
+| 2. Compress   | One line per input: claim, evidence, tag                                 | 5 min |
+| 3. Map        | 5 to 7 boxes with arrows, plus conflicts and gaps                        | 5 min |
+| 4. Constraint | The one limit, and a 7 day test that could prove you wrong               | 4 min |
+| 5. Transfer   | One other place the same pattern applies                                 | 2 min |
+| 6. Log        | A prediction and a check date                                            | 2 min |
 
 ### 1. Decision
 
-Write: "I am deciding ___ by ___. I would change my mind if ___."
+Write: "I am deciding [what] by [date]. I would change my mind if [condition]."
 
 A topic is not a decision. "Retention" is a topic. "Whether to rebuild onboarding by Friday" is a decision. If you cannot finish the last blank, you have already decided, and the rest of the worksheet will only decorate that choice.
 
@@ -60,7 +60,7 @@ Ask: "Where else in my business does this same pattern show up?" If the pattern 
 
 ### 6. Log
 
-Write: "I predict ___. Check on ___."
+Write: "I predict [outcome]. Check on [date]."
 
 Make the prediction scoreable with a number, a threshold, or a clear yes or no. "Retention improves" cannot be wrong, so it teaches nothing.
 
@@ -106,3 +106,53 @@ The numbers and details below are made up for illustration.
 ## Using it with Claude
 
 Install the `decision-worksheet` skill, then describe a decision you are facing or paste your notes. Claude walks the six steps with you, challenges your tags, and returns a one page worksheet with the weakest input and your next action. Come back on the check date to score the prediction.
+
+## Copy this worksheet
+
+A blank version to paste into your notes. Replace each bracket with your own words. One page, 20 minutes.
+
+```text
+# Decision Worksheet
+
+**Date:**
+
+## 1. Decision
+
+I am deciding [what] by [date].
+I would change my mind if [condition].
+
+## 2. Compress
+
+| Claim | Evidence | Tag (measured / told / guess) |
+| ----- | -------- | ----------------------------- |
+|       |          |                               |
+|       |          |                               |
+|       |          |                               |
+
+## 3. Map
+
+Chain: [box 1] -> [box 2] -> [box 3] -> [box 4] -> [box 5]
+
+- Conflicts:
+- Gaps:
+
+## 4. Constraint
+
+The one thing limiting the result: [constraint]
+Cheapest test that could prove me wrong within 7 days: [test]
+
+## 5. Transfer
+
+The same pattern shows up in: [where]
+
+## 6. Log
+
+I predict [outcome as a number, threshold, or yes/no].
+Check on [date].
+Result (fill in on the check date): right / wrong / unclear. Lesson: [one sentence]
+
+---
+
+**Weakest input:**
+**Next action:**
+```

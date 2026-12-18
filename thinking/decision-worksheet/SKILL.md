@@ -19,7 +19,7 @@ Be a sparring partner, not a scribe. The user grades their own inputs, so the mo
 
 Get this sentence filled in:
 
-> "I am deciding ___ by ___. I would change my mind if ___."
+> "I am deciding [what] by [date]. I would change my mind if [condition]."
 
 If the user cannot name a decision, they have a topic, not a problem. Help them narrow it to a choice between actions. If they cannot say what would change their mind, the decision is already made and the worksheet is theater. Say that plainly and ask whether they want to test the decision or move on to executing it.
 
@@ -64,7 +64,7 @@ Ask where else the same pattern shows up in the user's work. One example is enou
 
 Write a prediction with a check date:
 
-> "I predict ___. Check on ___."
+> "I predict [outcome]. Check on [date]."
 
 The prediction has to be scoreable: a number, a threshold, or a clear yes or no. "Retention improves" cannot be wrong, so it teaches nothing. "Day 3 return rises by at least 5 points" can. Set the check date for when the step 4 test results are readable.
 

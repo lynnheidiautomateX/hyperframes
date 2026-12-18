@@ -4,8 +4,8 @@
 
 ## 1. Decision
 
-I am deciding ___ by ___.
-I would change my mind if ___.
+I am deciding [what] by [date].
+I would change my mind if [condition].
 
 ## 2. Compress
 
@@ -17,25 +17,25 @@ I would change my mind if ___.
 
 ## 3. Map
 
-Chain: ___ -> ___ -> ___ -> ___ -> ___
+Chain: [box 1] -> [box 2] -> [box 3] -> [box 4] -> [box 5]
 
 - Conflicts:
 - Gaps:
 
 ## 4. Constraint
 
-The one thing limiting the result: ___
-Cheapest test that could prove me wrong within 7 days: ___
+The one thing limiting the result: [constraint]
+Cheapest test that could prove me wrong within 7 days: [test]
 
 ## 5. Transfer
 
-The same pattern shows up in: ___
+The same pattern shows up in: [where]
 
 ## 6. Log
 
-I predict ___ (number, threshold, or yes/no).
-Check on ___.
-Result (fill in on the check date): right / wrong / unclear. Lesson: ___
+I predict [outcome as a number, threshold, or yes/no].
+Check on [date].
+Result (fill in on the check date): right / wrong / unclear. Lesson: [one sentence]
 
 ---
 
